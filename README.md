@@ -30,6 +30,8 @@ every module is fetched over HTTP.
 ## Note
 
 Obfuscated with [RealObfuscator](https://github.com/linkoro57/RealObfuscator)
-in maximum mode: every function is compiled to a private register VM, with
-identifier mangling, encrypted strings, packed number tables and control-flow
-indirection. Deobfuscating or re-selling this build is not permitted.
+in advanced mode: identifier mangling, encrypted strings, packed number tables,
+property indirection and control-flow dispatch. Full register-bytecode
+virtualization was tried and dropped — on a 200 KB library it inflates to ~20 MB
+and wedges executors during decoding. Deobfuscating or re-selling this build is
+not permitted.
