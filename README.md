@@ -29,6 +29,7 @@ every module is fetched over HTTP.
 
 ## Note
 
-Obfuscated with [Prometheus](https://github.com/prometheus-lua/Prometheus)
-(identifier mangling, string encryption, number encoding). Deobfuscating or
-re-selling this build is not permitted.
+Obfuscated with [RealObfuscator](https://github.com/linkoro57/RealObfuscator)
+in maximum mode: every function is compiled to a private register VM, with
+identifier mangling, encrypted strings, packed number tables and control-flow
+indirection. Deobfuscating or re-selling this build is not permitted.
