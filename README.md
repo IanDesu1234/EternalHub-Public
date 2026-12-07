@@ -6,11 +6,13 @@ readable source is not published.
 ## Run
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/IanDesu1234/EternalHub-Public/main/EternalHubLoader.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/IanDesu1234/EternalHub-Public/main/v2/EternalHubLoader.lua"))()
 ```
 
 The loader downloads the rest from this repo, runs the key check, then loads the
-module for the current game.
+module for the current game. Everything it reads lives in the versioned `v2/`
+folder, so a new build gets new URLs instead of whatever an executor cached
+under the old path.
 
 ## Contents
 
